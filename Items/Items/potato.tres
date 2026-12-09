@@ -1,9 +1,10 @@
 [gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://ble2h2rg3knp2"]
 
-[ext_resource type="Texture2D" uid="uid://ka2tc73npiyp" path="res://Customer/customer_3.png" id="1_7v0av"]
+[ext_resource type="Texture2D" uid="uid://c6vjkjyewr4d3" path="res://Items/Assets/Ingredients/Potato.png" id="1_7v0av"]
 [ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_n43pd"]
 
 [resource]
 script = ExtResource("1_n43pd")
+Name = "Potato"
 Sprite = ExtResource("1_7v0av")
 metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

@@ -36,7 +36,6 @@ metadata/_custom_type_script = "uid://cnvkgholya0as"
 
 [node name="Crafer" type="Area2D" parent="." unique_id=178227633]
 position = Vector2(168, 0)
-input_pickable = false
 script = ExtResource("6_p1v5b")
 texture = ExtResource("7_wygdx")
 collision = Vector2(16, 60)

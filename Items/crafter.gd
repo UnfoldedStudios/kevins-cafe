@@ -1,5 +1,5 @@
 @tool
-class_name Crafer
+class_name Crafter
 extends Area2D
 
 @export_group("Body")
@@ -22,9 +22,9 @@ func _physics_process(delta):
 			match combining:
 				false:
 					for i in Inventory:
-						Recipes.execute_recipe(RecipeType,[i])
+						Recipes.execute_recipe(RecipeType,[i],self)
 				true:
-					Recipes.execute_recipe(RecipeType,Inventory)
+					Recipes.execute_recipe(RecipeType,Inventory,self)
 
 func refresh():
 	if texture != null:
@@ -39,11 +39,6 @@ func refresh():
 		nShape.size = collision
 		nCollision.shape = nShape
 		add_child(nCollision)
-		
-		if !mouse_entered.is_connected(mouse_enter):
-			print("done")
-			mouse_entered.connect(mouse_enter)
-			mouse_exited.connect(mouse_exit)
 	
 func _ready():
 	if !Engine.is_editor_hint():
@@ -53,21 +48,17 @@ func _process(_delta):
 	if Engine.is_editor_hint():
 		refresh()
 		
-func mouse_enter():
-	print("potato")
+func _mouse_enter():
 	MouseOn = true
 	
-func mouse_exit():
+func _mouse_exit():
 	MouseOn = false
 	
 func _unhandled_input(event):
 	if can_give:
-		print("Z")
 		if MouseOn:
-			print("Y")
 			if player.HeldItem != null:
-				print("A")
 				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
-					print("X")
-					Inventory.append(player.HeldItem)
+					var itemID : String = Recipes.itemList[player.HeldItem.Name]
+					Inventory.append(itemID)
 					player.HeldItem = null

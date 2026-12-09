@@ -25,7 +25,7 @@ func _item_entered(body):
 	if body is Item:
 		body.can_pickup = true
 		body.player = self
-	if body is Crafer:
+	if body is Crafter:
 		body.can_give = true
 		body.player = self
 
@@ -33,5 +33,5 @@ func _item_entered(body):
 func _item_exited(body):
 	if body is Item:
 		body.can_pickup = false
-	if body is Crafer:
+	if body is Crafter:
 		body.can_give = false

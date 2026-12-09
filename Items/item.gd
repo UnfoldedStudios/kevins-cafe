@@ -22,10 +22,6 @@ func refresh():
 		nShape.size = Vector2(16,16)
 		nCollision.shape = nShape
 		add_child(nCollision)
-		
-		if !mouse_entered.is_connected(mouse_enter):
-			mouse_entered.connect(mouse_enter)
-			mouse_exited.connect(mouse_exit)
 	
 func _ready():
 	if !Engine.is_editor_hint():
@@ -35,10 +31,10 @@ func _process(_delta):
 	if Engine.is_editor_hint():
 		refresh()
 		
-func mouse_enter():
+func _mouse_enter():
 	MouseOn = true
 	
-func mouse_exit():
+func _mouse_exit():
 	MouseOn = false
 	
 func _unhandled_input(event):
