@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b2jhq5lxv6ly0"]
+
+[ext_resource type="TileSet" uid="uid://b0e4fmlnck2vu" path="res://Tileset/TileSet.tres" id="1_bcbcq"]
+[ext_resource type="PackedScene" uid="uid://ccbrh86qbohid" path="res://Player/Player.tscn" id="1_c6gwx"]
+[ext_resource type="Texture2D" uid="uid://cewjj5sxdvev5" path="res://icon.svg" id="2_2dftf"]
+[ext_resource type="Script" uid="uid://cnvkgholya0as" path="res://Items/item.gd" id="4_eu7l1"]
+[ext_resource type="Resource" uid="uid://ble2h2rg3knp2" path="res://Items/Items/potato.tres" id="5_wygdx"]
+[ext_resource type="Script" uid="uid://b6ygld8yjeudd" path="res://Items/crafter.gd" id="6_p1v5b"]
+[ext_resource type="Texture2D" uid="uid://dlujl1qr3lpwc" path="res://Customer/customer_template.png" id="7_wygdx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
+size = Vector2(128, 128)
+
+[node name="Node2D" type="Node2D" unique_id=304778774]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=502297707]
+tile_set = ExtResource("1_bcbcq")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1196438755]
+position = Vector2(-120, 96)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=261935299]
+texture = ExtResource("2_2dftf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2122427503]
+shape = SubResource("RectangleShape2D_3xd07")
+
+[node name="CharacterBody2D" parent="." unique_id=1636924532 instance=ExtResource("1_c6gwx")]
+
+[node name="Item" type="Area2D" parent="." unique_id=1719861076 groups=["Item"]]
+position = Vector2(112, 0)
+script = ExtResource("4_eu7l1")
+item = ExtResource("5_wygdx")
+metadata/_custom_type_script = "uid://cnvkgholya0as"
+
+[node name="Crafer" type="Area2D" parent="." unique_id=178227633]
+position = Vector2(168, 0)
+input_pickable = false
+script = ExtResource("6_p1v5b")
+texture = ExtResource("7_wygdx")
+collision = Vector2(16, 60)
+RecipeType = "Test"
+metadata/_custom_type_script = "uid://b6ygld8yjeudd"

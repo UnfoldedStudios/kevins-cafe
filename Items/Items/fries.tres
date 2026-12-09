@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://bxb7dmwj8fge"]
+
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_cv7jp"]
+[ext_resource type="Texture2D" uid="uid://brg16ib61q2in" path="res://Customer/customer_1.png" id="1_vgdd4"]
+
+[resource]
+script = ExtResource("1_cv7jp")
+Name = "French Fires"
+Sprite = ExtResource("1_vgdd4")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"
