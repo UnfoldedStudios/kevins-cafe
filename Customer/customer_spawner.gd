@@ -7,7 +7,7 @@ extends Node2D
 
 var timer_has_started : bool
 
-var customer_timer : float = 20
+var customer_timer : float = 5
 
 func _physics_process(delta):
 	if world.customer_count < 11:

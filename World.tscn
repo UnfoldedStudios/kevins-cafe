@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://b2jhq5lxv6ly0"]
+[gd_scene format=4 uid="uid://b2jhq5lxv6ly0"]
 
 [ext_resource type="Script" uid="uid://dnac0hm4ag1uy" path="res://world.gd" id="1_6tx0c"]
 [ext_resource type="TileSet" uid="uid://b0e4fmlnck2vu" path="res://Tileset/TileSet.tres" id="1_bcbcq"]
@@ -22,7 +22,9 @@ script = ExtResource("1_6tx0c")
 player = NodePath("CharacterBody2D")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=502297707]
+tile_map_data = PackedByteArray("AAD7//n/AgABAAAAAAD8//n/AgADAAIAAAD+//n/AgACAAAAAAD///n/AgADAAAAAAAAAPn/AgAEAAAAAAD8//r/AgADAAMAAAD8//v/AgACAAIAAAD7//r/AgABAAEAAAD7//v/AgACAAIAAAD7//z/AgACAAMAAAD9//v/AgABAAIAAAD9//n/AgADAAIAAAD9//r/AgADAAMAAAABAPn/AgADAAIAAAABAPr/AgADAAMAAAACAPn/AgAEAAIAAAACAPr/AgAEAAMAAAD9//z/AgABAAMAAAD+//v/AgACAAIAAAD+//z/AgACAAMAAAD7//3/AgABAAQAAAD8//3/AgABAAQAAAD9//3/AgABAAQAAAD+//3/AgACAAQAAAD///3/AgACAAQAAAAAAP3/AgACAAQAAAABAP3/AgABAAQAAAACAP3/AgABAAQAAAAEAP3/AgAGAAQAAAADAP3/AgABAAQAAAAEAPz/AgAGAAMAAAAEAPv/AgAGAAIAAAAEAPr/AgAGAAEAAAAEAPn/AgAGAAAAAAABAPv/AgAFAAIAAAADAPn/AgAFAAAAAAD+//r/AgACAAEAAAAAAPr/AgAEAAEAAAD///r/AgADAAEAAAD///v/AgACAAIAAAAAAPv/AgACAAIAAAACAPv/AgACAAIAAAADAPv/AgABAAIAAAADAPr/AgAFAAEAAAD6//n/AgAAAAAAAAD6//r/AgAAAAEAAAD6//v/AgAAAAIAAAD6//z/AgAAAAMAAAD6//3/AgAAAAQAAAD8//z/AgACAAMAAAD///z/AgACAAMAAAAAAPz/AgACAAMAAAABAPz/AgACAAMAAAACAPz/AgACAAMAAAADAPz/AgACAAMAAAA=")
 tile_set = ExtResource("1_bcbcq")
+metadata/_edit_group_ = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1196438755]
 position = Vector2(-120, 96)
@@ -65,8 +67,7 @@ RecipeType = "Cooking"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="Fridge" type="Area2D" parent="." unique_id=1822601134]
-position = Vector2(168, 56)
-scale = Vector2(0.5, 0.5)
+position = Vector2(216, 0)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("10_f5c0m")
 collision = Vector2(44, 90)
@@ -74,7 +75,7 @@ RecipeType = "Chilling"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="Germany" type="Area2D" parent="." unique_id=1124031885]
-position = Vector2(168, 104)
+position = Vector2(166, -50)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("11_b2ar6")
@@ -83,7 +84,7 @@ RecipeType = "Cutting"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="CustomerSpawner" type="Node2D" parent="." unique_id=873628698 node_paths=PackedStringArray("world")]
-position = Vector2(0, -224)
+position = Vector2(-32, -336)
 script = ExtResource("10_fvag4")
 world = NodePath("..")
 metadata/_custom_type_script = "uid://cspkgi2m3qsfr"

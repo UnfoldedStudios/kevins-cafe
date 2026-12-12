@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://dcw7he0hbs50t"]
+
+[ext_resource type="Texture2D" uid="uid://mmh7n8mxj3n8" path="res://Items/Assets/whatthefuck.png" id="1_d830y"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_kati6"]
+
+[resource]
+script = ExtResource("1_kati6")
+Name = "The Pisa Tower"
+Sprite = ExtResource("1_d830y")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

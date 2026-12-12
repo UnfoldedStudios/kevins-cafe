@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://bvsdmc3smvjp4"]
+
+[ext_resource type="Texture2D" uid="uid://b50ywvgktpqxp" path="res://Items/Assets/Vodka.png" id="1_40uh8"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_qspro"]
+
+[resource]
+script = ExtResource("1_qspro")
+Name = "Vodka"
+Sprite = ExtResource("1_40uh8")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

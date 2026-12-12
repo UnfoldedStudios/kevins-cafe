@@ -66,7 +66,7 @@ func _load_all_items():
 	
 	config.load(path)
 	for section in config.get_sections():
-		for id in section:
+		for id in config.get_section_keys(section):
 			var recipe = config.get_value(section,id,{})
 			var result = recipe["Result"]
 			resultingItems[result] = itemList[result]
