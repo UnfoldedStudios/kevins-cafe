@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://deiaidpffp12b"]
+
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_gqyg1"]
+[ext_resource type="Texture2D" uid="uid://c0s5xdmu6ifge" path="res://Items/Assets/Ingredients/Wood.png" id="1_we3kq"]
+
+[resource]
+script = ExtResource("1_gqyg1")
+Name = "Wood"
+Sprite = ExtResource("1_we3kq")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

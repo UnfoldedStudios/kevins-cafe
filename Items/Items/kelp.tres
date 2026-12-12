@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://br6lnc2qxddro"]
+
+[ext_resource type="Texture2D" uid="uid://dh70t3k5ptgle" path="res://Items/Assets/Ingredients/Kelp.png" id="1_2h1at"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="2_alvu1"]
+
+[resource]
+script = ExtResource("2_alvu1")
+Name = "Kelp"
+Sprite = ExtResource("1_2h1at")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

@@ -9,7 +9,10 @@
 [ext_resource type="Resource" uid="uid://dpeb2trhr6wt0" path="res://Items/Items/raw_mystery_meat.tres" id="6_bah7m"]
 [ext_resource type="Script" uid="uid://b6ygld8yjeudd" path="res://Items/crafter.gd" id="6_p1v5b"]
 [ext_resource type="Texture2D" uid="uid://btjptnkvjjx2f" path="res://Cooking_Appliances/Rice_cooker.png" id="7_wygdx"]
+[ext_resource type="Resource" uid="uid://deiaidpffp12b" path="res://Items/Items/wood.tres" id="8_b2ar6"]
+[ext_resource type="Texture2D" uid="uid://bxpcxmf8p78a3" path="res://Cooking_Appliances/Refrigirator.png" id="10_f5c0m"]
 [ext_resource type="Script" uid="uid://cspkgi2m3qsfr" path="res://Customer/customer_spawner.gd" id="10_fvag4"]
+[ext_resource type="Texture2D" uid="uid://dyu1ikxed4n70" path="res://Cooking_Appliances/Geman_saw.png" id="11_b2ar6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
 size = Vector2(128, 128)
@@ -32,26 +35,51 @@ texture = ExtResource("2_2dftf")
 shape = SubResource("RectangleShape2D_3xd07")
 
 [node name="CharacterBody2D" parent="." unique_id=1636924532 instance=ExtResource("1_c6gwx")]
+z_index = 722
 
-[node name="Item" type="Area2D" parent="." unique_id=1719861076 groups=["Item"]]
+[node name="Item" type="Area2D" parent="." unique_id=1719861076]
 position = Vector2(112, 0)
 script = ExtResource("4_eu7l1")
 item = ExtResource("5_wygdx")
 metadata/_custom_type_script = "uid://cnvkgholya0as"
 
-[node name="Item2" type="Area2D" parent="." unique_id=1266619107 groups=["Item"]]
+[node name="Item2" type="Area2D" parent="." unique_id=1266619107]
 position = Vector2(112, 24)
 script = ExtResource("4_eu7l1")
 item = ExtResource("6_bah7m")
 metadata/_custom_type_script = "uid://cnvkgholya0as"
 
-[node name="Crafer" type="Area2D" parent="." unique_id=178227633]
+[node name="Item3" type="Area2D" parent="." unique_id=1993460254]
+position = Vector2(112, 56)
+script = ExtResource("4_eu7l1")
+item = ExtResource("8_b2ar6")
+metadata/_custom_type_script = "uid://cnvkgholya0as"
+
+[node name="Cooker" type="Area2D" parent="." unique_id=178227633]
 position = Vector2(168, 0)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("7_wygdx")
 collision = Vector2(64, 64)
-RecipeType = "Test"
+RecipeType = "Cooking"
+metadata/_custom_type_script = "uid://b6ygld8yjeudd"
+
+[node name="Fridge" type="Area2D" parent="." unique_id=1822601134]
+position = Vector2(168, 56)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("6_p1v5b")
+texture = ExtResource("10_f5c0m")
+collision = Vector2(44, 90)
+RecipeType = "Chilling"
+metadata/_custom_type_script = "uid://b6ygld8yjeudd"
+
+[node name="Germany" type="Area2D" parent="." unique_id=1124031885]
+position = Vector2(168, 104)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("6_p1v5b")
+texture = ExtResource("11_b2ar6")
+collision = Vector2(64, 64)
+RecipeType = "Cutting"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="CustomerSpawner" type="Node2D" parent="." unique_id=873628698 node_paths=PackedStringArray("world")]
