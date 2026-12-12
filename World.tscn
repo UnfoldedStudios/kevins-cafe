@@ -1,17 +1,22 @@
 [gd_scene format=3 uid="uid://b2jhq5lxv6ly0"]
 
+[ext_resource type="Script" uid="uid://dnac0hm4ag1uy" path="res://world.gd" id="1_6tx0c"]
 [ext_resource type="TileSet" uid="uid://b0e4fmlnck2vu" path="res://Tileset/TileSet.tres" id="1_bcbcq"]
 [ext_resource type="PackedScene" uid="uid://ccbrh86qbohid" path="res://Player/Player.tscn" id="1_c6gwx"]
 [ext_resource type="Texture2D" uid="uid://cewjj5sxdvev5" path="res://icon.svg" id="2_2dftf"]
 [ext_resource type="Script" uid="uid://cnvkgholya0as" path="res://Items/item.gd" id="4_eu7l1"]
 [ext_resource type="Resource" uid="uid://ble2h2rg3knp2" path="res://Items/Items/potato.tres" id="5_wygdx"]
+[ext_resource type="Resource" uid="uid://dpeb2trhr6wt0" path="res://Items/Items/raw_mystery_meat.tres" id="6_bah7m"]
 [ext_resource type="Script" uid="uid://b6ygld8yjeudd" path="res://Items/crafter.gd" id="6_p1v5b"]
-[ext_resource type="Texture2D" uid="uid://dlujl1qr3lpwc" path="res://Customer/customer_template.png" id="7_wygdx"]
+[ext_resource type="Texture2D" uid="uid://btjptnkvjjx2f" path="res://Cooking_Appliances/Rice_cooker.png" id="7_wygdx"]
+[ext_resource type="Script" uid="uid://cspkgi2m3qsfr" path="res://Customer/customer_spawner.gd" id="10_fvag4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
 size = Vector2(128, 128)
 
-[node name="Node2D" type="Node2D" unique_id=304778774]
+[node name="Node2D" type="Node2D" unique_id=304778774 node_paths=PackedStringArray("player")]
+script = ExtResource("1_6tx0c")
+player = NodePath("CharacterBody2D")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=502297707]
 tile_set = ExtResource("1_bcbcq")
@@ -34,10 +39,26 @@ script = ExtResource("4_eu7l1")
 item = ExtResource("5_wygdx")
 metadata/_custom_type_script = "uid://cnvkgholya0as"
 
+[node name="Item2" type="Area2D" parent="." unique_id=1266619107 groups=["Item"]]
+position = Vector2(112, 24)
+script = ExtResource("4_eu7l1")
+item = ExtResource("6_bah7m")
+metadata/_custom_type_script = "uid://cnvkgholya0as"
+
 [node name="Crafer" type="Area2D" parent="." unique_id=178227633]
 position = Vector2(168, 0)
+scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("7_wygdx")
-collision = Vector2(16, 60)
+collision = Vector2(64, 64)
 RecipeType = "Test"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
+
+[node name="CustomerSpawner" type="Node2D" parent="." unique_id=873628698 node_paths=PackedStringArray("world")]
+position = Vector2(0, -224)
+script = ExtResource("10_fvag4")
+world = NodePath("..")
+metadata/_custom_type_script = "uid://cspkgi2m3qsfr"
+
+[node name="Timer" type="Timer" parent="CustomerSpawner" unique_id=221348175]
+wait_time = 5.0

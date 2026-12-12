@@ -16,13 +16,13 @@ func execute_recipe(type : String,inputs : Array,source : Crafter):
 				var result = recipe["Result"]
 				var time = recipe["Time"]
 				if inputs == ingredients:
+					for c in inputs:
+						for i in source.Inventory:
+							if i[0] == c:
+								var idx = source.Inventory.find(i)
+								source.Inventory.remove_at(idx)
 					await get_tree().create_timer(time).timeout
-					for i in inputs:
-						var idx = source.Inventory.find(i)
-						source.Inventory.remove_at(idx)
-					source.Inventory.append(result)
-					print(result)
-					
+					source.Inventory.append([result,itemList[result]])
 					
 	
 func _load_all_items():
@@ -32,7 +32,7 @@ func _load_all_items():
 		var wname = file.replace(".tres", "")
 		var path = base + file
 		var item = load(path)
-		itemList[item.Name] = wname
+		itemList[wname] = item
 
 func _ready():
 	_load_all_items()

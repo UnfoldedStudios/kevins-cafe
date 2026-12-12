@@ -8,23 +8,22 @@ extends Area2D
 @export_group("Recipe")
 @export var RecipeType : String 
 @export var Slots : int = 1
-@export var combining : bool
 
-var Inventory : Array[String]
+var Inventory : Array[Array]
 
 var MouseOn : bool
 var can_give : bool
 var player : Player
 
+var prevInventory : Array[Array]
+
 func _physics_process(delta):
 	if !Engine.is_editor_hint():
 		if !Inventory.is_empty():
-			match combining:
-				false:
-					for i in Inventory:
-						Recipes.execute_recipe(RecipeType,[i],self)
-				true:
-					Recipes.execute_recipe(RecipeType,Inventory,self)
+			if prevInventory != Inventory:
+				prevInventory = Inventory
+				for i in Inventory:
+					Recipes.execute_recipe(RecipeType,[i[0]],self)
 
 func refresh():
 	if texture != null:
@@ -57,8 +56,18 @@ func _mouse_exit():
 func _unhandled_input(event):
 	if can_give:
 		if MouseOn:
-			if player.HeldItem != null:
+			if Inventory.is_empty():
 				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
-					var itemID : String = Recipes.itemList[player.HeldItem.Name]
-					Inventory.append(itemID)
-					player.HeldItem = null
+					if player.HeldItem != null:
+						var itemID : String = Recipes.itemList.find_key(player.HeldItem)
+						Inventory.append([itemID,player.HeldItem])
+						player.HeldItem = null
+			else:
+				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
+					if player.HeldItem == null:
+						player.HeldItem = Inventory[0][1]
+						Inventory.remove_at(0)
+					else:
+						Inventory.append([Recipes.itemList.find_key(player.HeldItem),player.HeldItem])
+						player.HeldItem = Inventory[0][1]
+						Inventory.remove_at(0)

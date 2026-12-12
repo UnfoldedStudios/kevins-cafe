@@ -15,6 +15,7 @@ func refresh():
 			i.call_deferred("queue_free")
 		var nSprite := Sprite2D.new()
 		nSprite.texture = item.Sprite
+		nSprite.scale = item.Scale
 		add_child(nSprite)
 		
 		var nCollision := CollisionShape2D.new()

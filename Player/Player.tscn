@@ -2,6 +2,17 @@
 
 [ext_resource type="Script" uid="uid://bx2llkrey0fe5" path="res://Player/Player.gd" id="1_q3lat"]
 [ext_resource type="SpriteFrames" uid="uid://bydnnlbyj00lq" path="res://Player/PlayerFrames.tres" id="2_q3lat"]
+[ext_resource type="AudioStream" uid="uid://c7q4d1wu6joyk" path="res://Sounds/Music/order up.mp3" id="3_p7tob"]
+[ext_resource type="AudioStream" uid="uid://cfayd4g8scd6h" path="res://Sounds/Music/order up 1 customer.mp3" id="4_dm7nj"]
+[ext_resource type="AudioStream" uid="uid://bknaxw0v4tbot" path="res://Sounds/Music/order up 2 customer.mp3" id="5_3mea3"]
+[ext_resource type="AudioStream" uid="uid://cr2ttnp3ga20g" path="res://Sounds/Music/order up 3 customer.mp3" id="6_7v5gs"]
+[ext_resource type="AudioStream" uid="uid://dm3i1c7kkdl3t" path="res://Sounds/Music/order up 4 customer.mp3" id="7_8sa4y"]
+[ext_resource type="AudioStream" uid="uid://dehasy6kkxcbe" path="res://Sounds/Music/order up 5 customer.mp3" id="8_3nb2p"]
+[ext_resource type="AudioStream" uid="uid://syuepvwj2a1a" path="res://Sounds/Music/order up 6 customer.mp3" id="9_d7xyo"]
+[ext_resource type="AudioStream" uid="uid://e6wt2sqao8mk" path="res://Sounds/Music/order up 7 customer.mp3" id="10_evw08"]
+[ext_resource type="AudioStream" uid="uid://wyy6bmejjkbs" path="res://Sounds/Music/order up 8 customer.mp3" id="11_roy6y"]
+[ext_resource type="AudioStream" uid="uid://ddfata1o3w0nt" path="res://Sounds/Music/order up 9 customer.mp3" id="12_u5tep"]
+[ext_resource type="AudioStream" uid="uid://b605jrjmegkoc" path="res://Sounds/Music/order up 10 customer.mp3" id="13_ps8ct"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xpvrh"]
 size = Vector2(18, 44)
@@ -18,10 +29,11 @@ shape = SubResource("RectangleShape2D_xpvrh")
 
 [node name="PlayerSprite" type="AnimatedSprite2D" parent="." unique_id=1776106341]
 sprite_frames = ExtResource("2_q3lat")
-animation = &"idledown"
+animation = &"down"
 
 [node name="ItemTexture" type="Sprite2D" parent="." unique_id=1938053321]
-position = Vector2(0, -64)
+position = Vector2(0, -48)
+scale = Vector2(0.5, 0.5)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1228161821]
 metadata/_edit_lock_ = true
@@ -32,6 +44,62 @@ metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1715528787]
 shape = SubResource("CircleShape2D_3xd07")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1077902328]
+
+[node name="NoCustomer" type="AudioStreamPlayer2D" parent="." unique_id=174968628]
+stream = ExtResource("3_p7tob")
+autoplay = true
+
+[node name="Customer1" type="AudioStreamPlayer2D" parent="." unique_id=1207686608]
+stream = ExtResource("4_dm7nj")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer2" type="AudioStreamPlayer2D" parent="." unique_id=1921889339]
+stream = ExtResource("5_3mea3")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer3" type="AudioStreamPlayer2D" parent="." unique_id=1394691226]
+stream = ExtResource("6_7v5gs")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer4" type="AudioStreamPlayer2D" parent="." unique_id=1648591509]
+stream = ExtResource("7_8sa4y")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer5" type="AudioStreamPlayer2D" parent="." unique_id=1916067212]
+stream = ExtResource("8_3nb2p")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer6" type="AudioStreamPlayer2D" parent="." unique_id=1656430407]
+stream = ExtResource("9_d7xyo")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer7" type="AudioStreamPlayer2D" parent="." unique_id=1324938573]
+stream = ExtResource("10_evw08")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer8" type="AudioStreamPlayer2D" parent="." unique_id=1047339813]
+stream = ExtResource("11_roy6y")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer9" type="AudioStreamPlayer2D" parent="." unique_id=682551605]
+stream = ExtResource("12_u5tep")
+volume_db = -80.0
+autoplay = true
+
+[node name="Customer10" type="AudioStreamPlayer2D" parent="." unique_id=238092763]
+stream = ExtResource("13_ps8ct")
+volume_db = -80.0
+autoplay = true
 
 [connection signal="area_entered" from="Area2D" to="." method="_item_entered"]
 [connection signal="area_exited" from="Area2D" to="." method="_item_exited"]

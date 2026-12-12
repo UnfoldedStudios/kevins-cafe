@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://gx1hjxjb0mer" path="res://Player/player_up_0.png" id="1_u8mwe"]
 [ext_resource type="Texture2D" uid="uid://thn8wyw4cfd" path="res://Player/player_up_1.png" id="2_33it6"]
+[ext_resource type="Texture2D" uid="uid://vx6ul0rmxo0m" path="res://Player/player_down_1.png" id="2_a5s20"]
+[ext_resource type="Texture2D" uid="uid://cukaqlpc7spvc" path="res://Player/player_down_2.png" id="3_3e3s0"]
 [ext_resource type="Texture2D" uid="uid://bqe7s21roj6xm" path="res://Player/player_up_2.png" id="3_uilqw"]
 [ext_resource type="Texture2D" uid="uid://dim5lg0vngbyu" path="res://Player/player_down_0.png" id="4_33it6"]
 [ext_resource type="Texture2D" uid="uid://bdsm8cdxlrash" path="res://Player/player_side_0.png" id="4_a5s20"]
@@ -12,16 +14,16 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_u8mwe")
+"texture": ExtResource("4_33it6")
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_33it6")
+"texture": ExtResource("2_a5s20")
 }, {
 "duration": 1.0,
-"texture": ExtResource("1_u8mwe")
+"texture": ExtResource("4_33it6")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_uilqw")
+"texture": ExtResource("3_3e3s0")
 }],
 "loop": 1,
 "name": &"down",

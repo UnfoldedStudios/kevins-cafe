@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://b5ydewmdtopy7"]
+
+[ext_resource type="Texture2D" uid="uid://2im5ryfx2720" path="res://Items/Assets/Mystery_Meat.png" id="1_odt07"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="2_0rkj0"]
+
+[resource]
+script = ExtResource("2_0rkj0")
+Name = "Mystery Meat (raw)"
+Sprite = ExtResource("1_odt07")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

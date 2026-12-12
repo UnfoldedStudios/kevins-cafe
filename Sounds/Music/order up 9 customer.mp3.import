@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ddfata1o3w0nt"
+path="res://.godot/imported/order up 9 customer.mp3-7fde9c9c052af0e783dc728850ae32ba.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Music/order up 9 customer.mp3"
+dest_files=["res://.godot/imported/order up 9 customer.mp3-7fde9c9c052af0e783dc728850ae32ba.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
