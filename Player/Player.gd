@@ -88,9 +88,18 @@ func _item_entered(body):
 	if body is Crafter or body is Cabinet:
 		body.can_give = true
 		body.player = self
+	if body is Area2D:
+		var cust = body.get_parent()
+		if cust is Customer:
+			cust.can_give = true
+			cust.player = self
 
 func _item_exited(body):
 	if body is Item:
 		body.can_pickup = false
 	if body is Crafter or body is Cabinet:
 		body.can_give = false
+	if body is Area2D:
+		var cust = body.get_parent()
+		if cust is Customer:
+			cust.can_give = false

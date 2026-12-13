@@ -15,6 +15,8 @@ var MouseOn : bool
 var can_give : bool
 var player : Player
 
+var Crafting : bool
+
 var prevInventory : Array[Array]
 
 func _physics_process(delta):
@@ -54,20 +56,21 @@ func _mouse_exit():
 	MouseOn = false
 	
 func _unhandled_input(event):
-	if can_give:
-		if MouseOn:
-			if Inventory.is_empty():
-				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
-					if player.HeldItem != null:
-						var itemID : String = Recipes.itemList.find_key(player.HeldItem)
-						Inventory.append([itemID,player.HeldItem])
-						player.HeldItem = null
-			else:
-				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
-					if player.HeldItem == null:
-						player.HeldItem = Inventory[0][1]
-						Inventory.remove_at(0)
-					else:
-						Inventory.append([Recipes.itemList.find_key(player.HeldItem),player.HeldItem])
-						player.HeldItem = Inventory[0][1]
-						Inventory.remove_at(0)
+	if !Crafting:
+		if can_give:
+			if MouseOn:
+				if Inventory.is_empty():
+					if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
+						if player.HeldItem != null:
+							var itemID : String = Recipes.itemList.find_key(player.HeldItem)
+							Inventory.append([itemID,player.HeldItem])
+							player.HeldItem = null
+				else:
+					if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
+						if player.HeldItem == null:
+							player.HeldItem = Inventory[0][1]
+							Inventory.remove_at(0)
+						else:
+							Inventory.append([Recipes.itemList.find_key(player.HeldItem),player.HeldItem])
+							player.HeldItem = Inventory[0][1]
+							Inventory.remove_at(0)
