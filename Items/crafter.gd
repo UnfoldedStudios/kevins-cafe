@@ -20,7 +20,7 @@ var Crafting : bool
 var prevInventory : Array[Array]
 
 var Progress : ProgressBar
-var world : World
+@export var world : World
 
 var nTimer : int = 60
 var nnTimer : int = 60

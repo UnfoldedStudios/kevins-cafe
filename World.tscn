@@ -63,56 +63,72 @@ script = ExtResource("4_eu7l1")
 item = ExtResource("15_6w02q")
 metadata/_custom_type_script = "uid://cnvkgholya0as"
 
-[node name="Cooker" type="Area2D" parent="." unique_id=178227633]
+[node name="Cooker" type="Area2D" parent="." unique_id=178227633 node_paths=PackedStringArray("world")]
 position = Vector2(419, 322)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("7_wygdx")
 collision = Vector2(64, 64)
 RecipeType = "Frying"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
-[node name="Cooker2" type="Area2D" parent="." unique_id=787431141]
+[node name="Cooker2" type="Area2D" parent="." unique_id=787431141 node_paths=PackedStringArray("world")]
 position = Vector2(419, 424)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("7_wygdx")
 collision = Vector2(64, 64)
 RecipeType = "Frying"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
-[node name="Fridge" type="Area2D" parent="." unique_id=1822601134]
+[node name="Fridge" type="Area2D" parent="." unique_id=1822601134 node_paths=PackedStringArray("world")]
 position = Vector2(-416, 264)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("10_f5c0m")
 collision = Vector2(44, 90)
 RecipeType = "Chilling"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
-[node name="Fridge2" type="Area2D" parent="." unique_id=1182016596]
+[node name="Fridge2" type="Area2D" parent="." unique_id=1182016596 node_paths=PackedStringArray("world")]
 position = Vector2(-288, 264)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("10_f5c0m")
 collision = Vector2(44, 90)
 RecipeType = "Chilling"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
-[node name="Germany" type="Area2D" parent="." unique_id=1124031885]
+[node name="Germany" type="Area2D" parent="." unique_id=1124031885 node_paths=PackedStringArray("world")]
 position = Vector2(-95, 472)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("11_b2ar6")
 collision = Vector2(64, 64)
 RecipeType = "Cutting"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
-[node name="Germany2" type="Area2D" parent="." unique_id=964558716]
+[node name="Germany2" type="Area2D" parent="." unique_id=964558716 node_paths=PackedStringArray("world")]
 position = Vector2(32, 536)
 scale = Vector2(0.5, 0.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("11_b2ar6")
 collision = Vector2(64, 64)
 RecipeType = "Cutting"
+world = NodePath("..")
+metadata/_custom_type_script = "uid://b6ygld8yjeudd"
+
+[node name="PizzaOven" type="Area2D" parent="." unique_id=1297840408 node_paths=PackedStringArray("world")]
+position = Vector2(831, 449.00003)
+scale = Vector2(1.5, 1.5)
+script = ExtResource("6_p1v5b")
+texture = ExtResource("17_1fphk")
+collision = Vector2(64, 63)
+RecipeType = "Cooking"
+world = NodePath("..")
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="CustomerSpawner" type="Node2D" parent="." unique_id=873628698 node_paths=PackedStringArray("world")]
@@ -213,15 +229,6 @@ metadata/_custom_type_script = "uid://37foly0m68sr"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1444476277]
 position = Vector2(-356.5, 245)
 shape = SubResource("RectangleShape2D_6w02q")
-
-[node name="Crafter" type="Area2D" parent="." unique_id=1297840408]
-position = Vector2(831, 449.00003)
-scale = Vector2(1.5, 1.5)
-script = ExtResource("6_p1v5b")
-texture = ExtResource("17_1fphk")
-collision = Vector2(64, 63)
-RecipeType = "Cooking"
-metadata/_custom_type_script = "uid://b6ygld8yjeudd"
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=1747402916]
 visible = false
