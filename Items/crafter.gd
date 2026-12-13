@@ -28,11 +28,9 @@ var nnTimer : int = 60
 func _physics_process(delta):
 	if !Engine.is_editor_hint():
 		if !Inventory.is_empty():
-			if prevInventory != Inventory:
-				prevInventory = Inventory
+			if !Crafting:
 				for i in Inventory:
 					Recipes.execute_recipe(RecipeType,[i[0]],self)
-
 func refresh():
 	if texture != null:
 		for i in get_children():
