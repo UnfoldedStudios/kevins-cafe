@@ -82,14 +82,15 @@ func _physics_process(delta):
 
 func _item_entered(body):
 	if body is Item:
-		body.can_pickup = true
-		body.player = self
-	if body is Crafter:
+		if HeldItem == null:
+			body.can_pickup = true
+			body.player = self
+	if body is Crafter or body is Cabinet:
 		body.can_give = true
 		body.player = self
 
 func _item_exited(body):
 	if body is Item:
 		body.can_pickup = false
-	if body is Crafter:
+	if body is Crafter or body is Cabinet:
 		body.can_give = false

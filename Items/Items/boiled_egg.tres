@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://c3oc1b3c4mpcg"]
+
+[ext_resource type="Texture2D" uid="uid://b0bg8px6e287i" path="res://Items/Assets/Boiled_Egg.png" id="1_tqhxw"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_x7r34"]
+
+[resource]
+script = ExtResource("1_x7r34")
+Name = "Boiled Egg"
+Sprite = ExtResource("1_tqhxw")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

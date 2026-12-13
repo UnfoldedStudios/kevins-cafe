@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://cv3dqx5lw7p73"]
+
+[ext_resource type="Texture2D" uid="uid://y8p6r0xpwdut" path="res://Items/Assets/Ingredients/Bacon_And_Egg.png" id="1_8j84g"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_p2pf2"]
+
+[resource]
+script = ExtResource("1_p2pf2")
+Name = "Bacon And Eggs"
+Sprite = ExtResource("1_8j84g")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

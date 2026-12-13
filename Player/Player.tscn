@@ -22,6 +22,7 @@ radius = 64.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1636924532]
 script = ExtResource("1_q3lat")
+Speed = 2.5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1053624908]
 position = Vector2(0, 2.5)

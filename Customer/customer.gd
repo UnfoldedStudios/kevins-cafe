@@ -28,4 +28,4 @@ func _ready():
 func _physics_process(delta):
 	match state:
 		State.Coming:
-			global_position = global_position.move_toward(Vector2((40*customer_number)-32,-250),delta * 150)
+			global_position = global_position.move_toward(Vector2((40*customer_number)+84,-200),delta * 150)

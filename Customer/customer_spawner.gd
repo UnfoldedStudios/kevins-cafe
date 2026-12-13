@@ -15,8 +15,8 @@ func _physics_process(delta):
 			timer.start(customer_timer)
 			timer_has_started = true
 			await timer.timeout
-			customer_timer -= 0.25
-			customer_timer = clampf(customer_timer,5,20)
+			customer_timer -= 4
+			customer_timer = clampf(customer_timer,1,20)
 			timer_has_started = false
 			var customer = Customer.new()
 			world.add_child(customer)
