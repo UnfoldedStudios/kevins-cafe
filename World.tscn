@@ -17,12 +17,17 @@
 [ext_resource type="Resource" uid="uid://cxptdu4b2jvfd" path="res://Items/Items/egg.tres" id="15_6w02q"]
 [ext_resource type="Resource" uid="uid://br6lnc2qxddro" path="res://Items/Items/kelp.tres" id="15_gn8l5"]
 [ext_resource type="Texture2D" uid="uid://dwrmlgb4hwec8" path="res://Cooking_Appliances/Pizza_oven.png" id="17_1fphk"]
+[ext_resource type="StyleBox" uid="uid://bmsy4ibccac1c" path="res://Items/Assets/StyleBox/ProgressBar.tres" id="18_cvq6i"]
+[ext_resource type="StyleBox" uid="uid://cevgc5vlprwxc" path="res://Items/Assets/StyleBox/ProgressFill.tres" id="19_6tx0c"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gn8l5"]
 size = Vector2(199, 79)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6w02q"]
 size = Vector2(181, 58)
+
+[sub_resource type="SystemFont" id="SystemFont_6tx0c"]
+font_names = PackedStringArray("Cooper Std")
 
 [node name="Node2D" type="Node2D" unique_id=304778774 node_paths=PackedStringArray("player")]
 script = ExtResource("1_6tx0c")
@@ -50,7 +55,7 @@ metadata/_edit_lock_ = true
 
 [node name="CharacterBody2D" parent="." unique_id=1636924532 instance=ExtResource("1_c6gwx")]
 z_index = 722
-position = Vector2(0, 366)
+position = Vector2(-288, -168)
 
 [node name="Item" type="Area2D" parent="." unique_id=319933114]
 position = Vector2(-159, -284)
@@ -215,4 +220,18 @@ scale = Vector2(1.5, 1.5)
 script = ExtResource("6_p1v5b")
 texture = ExtResource("17_1fphk")
 collision = Vector2(64, 63)
+RecipeType = "Cooking"
 metadata/_custom_type_script = "uid://b6ygld8yjeudd"
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1747402916]
+visible = false
+offset_left = -56.0
+offset_top = -96.0
+offset_right = -41.0
+offset_bottom = -24.0
+theme_override_fonts/font = SubResource("SystemFont_6tx0c")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/background = ExtResource("18_cvq6i")
+theme_override_styles/fill = ExtResource("19_6tx0c")
+fill_mode = 3
+show_percentage = false
