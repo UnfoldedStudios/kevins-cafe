@@ -19,6 +19,12 @@ var Crafting : bool
 
 var prevInventory : Array[Array]
 
+var Progress : ProgressBar
+var world : World
+
+var nTimer : int = 60
+var nnTimer : int = 60
+
 func _physics_process(delta):
 	if !Engine.is_editor_hint():
 		if !Inventory.is_empty():
@@ -42,6 +48,21 @@ func refresh():
 		add_child(nCollision)
 	
 func _ready():
+	var nProgress = ProgressBar.new()
+	nProgress.show_percentage = false
+	nProgress.fill_mode = Progress.FILL_BOTTOM_TO_TOP
+	nProgress.add_theme_stylebox_override("background",world.progress_bar.get_theme_stylebox("background"))
+	nProgress.add_theme_stylebox_override("fill",world.progress_bar.get_theme_stylebox("fill"))
+	nProgress.size = world.progress_bar.size
+	nProgress.scale *= 0.5
+	nProgress.min_value = 0
+	nProgress.max_value = nnTimer
+	nProgress.value = nnTimer
+	add_child(nProgress)
+	Progress = nProgress
+	Progress.visible = false
+	Progress.global_position.y -= 60
+	Progress.global_position.x -= 30
 	if !Engine.is_editor_hint():
 		refresh()
 		

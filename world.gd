@@ -5,6 +5,7 @@ extends Node2D
 
 var customer_count : int = 0
 
+var customer_count_no_perm : int = 0
 var permanent_count : int = 0
 
 var music_off : int = -80
@@ -15,16 +16,18 @@ var is_11 : bool
 var timer11 : int = 60
 var ntimer : int = 60
 
+var score : int
+
+var scoreTimer : int = 60
+var nscoreTimer : int = 60
+
 @onready var progress_bar : ProgressBar = $ProgressBar
 
 func _ready():
+	nscoreTimer = scoreTimer
 	customer_play()
 
 func customer_play():
-	customer_count = 0
-	for i in get_children():
-		if i is Customer:
-			customer_count += 1 + permanent_count
 	match customer_count:
 		0:
 			is_11 = false
@@ -70,7 +73,24 @@ func customer_play():
 		11:
 			is_11 = true
 			
-func _physics_process(delta):
+func _physics_process(_delta):
+	customer_count = 0
+	customer_count_no_perm = 0
+	for i in get_children():
+		if i is Customer:
+			customer_count += 1 + permanent_count
+			customer_count_no_perm += 1
+	player.score.text = "Score: " + str(score)
+	if permanent_count > 0:
+		player.customers.text = "Customers: " + str(customer_count_no_perm) + " + " + str(permanent_count)
+	else:
+		player.customers.text = "Customers: " + str(customer_count_no_perm)
+	nscoreTimer -= 1
+	
+	if nscoreTimer < 1:
+		score += 1
+		nscoreTimer = scoreTimer
+	
 	if is_11:
 		ntimer -= 1
 		if ntimer < 1:

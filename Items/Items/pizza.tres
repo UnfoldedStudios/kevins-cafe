@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemResource" format=3 uid="uid://bd1j5n4ruimuu"]
+
+[ext_resource type="Texture2D" uid="uid://dc8a4opn1ltwy" path="res://Items/Assets/Pizza_Pepperoni.png" id="1_0gr38"]
+[ext_resource type="Script" uid="uid://bn0r1tj8ayllu" path="res://Items/item_resource.gd" id="1_mpr57"]
+
+[resource]
+script = ExtResource("1_mpr57")
+Name = "Pizza"
+Sprite = ExtResource("1_0gr38")
+metadata/_custom_type_script = "uid://bn0r1tj8ayllu"

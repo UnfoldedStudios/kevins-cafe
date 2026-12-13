@@ -22,7 +22,6 @@ radius = 64.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1636924532]
 script = ExtResource("1_q3lat")
-Speed = 2.5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1053624908]
 position = Vector2(0, 2.5)
@@ -102,6 +101,20 @@ autoplay = true
 stream = ExtResource("13_ps8ct")
 volume_db = -80.0
 autoplay = true
+
+[node name="Score" type="Label" parent="." unique_id=386860661]
+offset_left = -344.0
+offset_top = -202.0
+offset_right = -228.0
+offset_bottom = -179.0
+text = "Score: 0000000"
+
+[node name="Customers" type="Label" parent="." unique_id=665195378]
+offset_left = -344.0
+offset_top = -178.0
+offset_right = -233.0
+offset_bottom = -155.0
+text = "Customers: 00"
 
 [connection signal="area_entered" from="Area2D" to="." method="_item_entered"]
 [connection signal="area_exited" from="Area2D" to="." method="_item_exited"]

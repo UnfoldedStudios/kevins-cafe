@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-@export var Speed : float = 1.5
+@export var Speed : float = 3
 @export var HeldItem : ItemResource
 
 @onready var item_texture = $ItemTexture
@@ -18,6 +18,9 @@ extends CharacterBody2D
 @onready var customer_8 = $Customer8
 @onready var customer_9 = $Customer9
 @onready var customer_10 = $Customer10
+
+@onready var score = $Score
+@onready var customers = $Customers
 
 var held_item_name : String = ""
 

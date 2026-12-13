@@ -115,6 +115,10 @@ func fail():
 	world.permanent_count += 1
 	state = State.Recieve
 	
+func win():
+	world.score += int(Progress.value/2)
+	state = State.Recieve
+	
 func _mouse_enter():
 	MouseOn = true
 	
@@ -129,4 +133,4 @@ func _unhandled_input(_event):
 					if player.HeldItem.Sprite == item_needed.texture:
 						recieved_item = player.HeldItem
 						player.HeldItem = null
-						state = State.Recieve
+						win()
