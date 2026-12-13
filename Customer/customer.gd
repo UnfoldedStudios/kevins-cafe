@@ -33,7 +33,7 @@ var nTimer : int = 60
 var nnTimer : int = 60
 
 func _ready():
-	nTimer = randi_range(60,180)
+	nTimer = randi_range(30,60)
 	nnTimer = nTimer * 60
 	var nSprite := Sprite2D.new()
 	nSprite.texture = textures.pick_random()
