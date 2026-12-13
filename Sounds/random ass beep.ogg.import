@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dw3qs4f01wpp0"
+path="res://.godot/imported/random ass beep.ogg-bb33a3410459e21a23cd51ede7c76cf9.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sounds/random ass beep.ogg"
+dest_files=["res://.godot/imported/random ass beep.ogg-bb33a3410459e21a23cd51ede7c76cf9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

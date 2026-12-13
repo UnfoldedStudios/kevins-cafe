@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5b74vjto1fcr"
+path="res://.godot/imported/random ass beep 2.mp3-4945a6c1b935fbd22e8c6157705384f9.mp3str"
+
+[deps]
+
+source_file="res://Sounds/random ass beep 2.mp3"
+dest_files=["res://.godot/imported/random ass beep 2.mp3-4945a6c1b935fbd22e8c6157705384f9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
