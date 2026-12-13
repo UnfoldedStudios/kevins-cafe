@@ -21,7 +21,7 @@ var score : int
 var scoreTimer : int = 60
 var nscoreTimer : int = 60
 
-@onready var progress_bar : ProgressBar = $ProgressBar
+@export var progress_bar : ProgressBar
 
 func _ready():
 	nscoreTimer = scoreTimer

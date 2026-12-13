@@ -130,7 +130,8 @@ func _unhandled_input(_event):
 		if MouseOn:
 			if recieved_item == null:
 				if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
-					if player.HeldItem.Sprite == item_needed.texture:
-						recieved_item = player.HeldItem
-						player.HeldItem = null
-						win()
+					if player.HeldItem != null:
+						if player.HeldItem.Sprite == item_needed.texture:
+							recieved_item = player.HeldItem
+							player.HeldItem = null
+							win()

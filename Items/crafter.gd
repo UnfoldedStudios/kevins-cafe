@@ -56,8 +56,6 @@ func _ready():
 	nProgress.size = world.progress_bar.size
 	nProgress.scale *= 0.5
 	nProgress.min_value = 0
-	nProgress.max_value = nnTimer
-	nProgress.value = nnTimer
 	add_child(nProgress)
 	Progress = nProgress
 	Progress.visible = false
