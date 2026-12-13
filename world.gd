@@ -33,38 +33,47 @@ func customer_play():
 			is_11 = false
 		1:
 			player.customer_1.volume_db = music_on
+			player.customer_2.volume_db = music_off
 			is_11 = false
 		2:
 			player.customer_1.volume_db = music_off
 			player.customer_2.volume_db = music_on
+			player.customer_3.volume_db = music_off
 			is_11 = false
 		3:
 			player.customer_2.volume_db = music_off
 			player.customer_3.volume_db = music_on
+			player.customer_4.volume_db = music_off
 			is_11 = false
 		4:
 			player.customer_3.volume_db = music_off
 			player.customer_4.volume_db = music_on
+			player.customer_5.volume_db = music_off
 			is_11 = false
 		5:
 			player.customer_4.volume_db = music_off
 			player.customer_5.volume_db = music_on
+			player.customer_6.volume_db = music_off
 			is_11 = false
 		6:
 			player.customer_5.volume_db = music_off
 			player.customer_6.volume_db = music_on
+			player.customer_7.volume_db = music_off
 			is_11 = false
 		7:
 			player.customer_6.volume_db = music_off
 			player.customer_7.volume_db = music_on
+			player.customer_8.volume_db = music_off
 			is_11 = false
 		8:
 			player.customer_7.volume_db = music_off
 			player.customer_8.volume_db = music_on
+			player.customer_9.volume_db = music_off
 			is_11 = false
 		9:
 			player.customer_8.volume_db = music_off
 			player.customer_9.volume_db = music_on
+			player.customer_10.volume_db = music_off
 			is_11 = false
 		10:
 			player.customer_9.volume_db = music_off
