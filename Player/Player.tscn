@@ -116,5 +116,13 @@ offset_right = -233.0
 offset_bottom = -155.0
 text = "Customers: 00"
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1934236698]
+visible = false
+offset_left = -688.0
+offset_top = -408.0
+offset_right = 904.0
+offset_bottom = 648.0
+color = Color(0.93, 0, 0, 0.18039216)
+
 [connection signal="area_entered" from="Area2D" to="." method="_item_entered"]
 [connection signal="area_exited" from="Area2D" to="." method="_item_exited"]

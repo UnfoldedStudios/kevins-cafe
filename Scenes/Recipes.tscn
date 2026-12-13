@@ -1,0 +1,338 @@
+[gd_scene format=4 uid="uid://bc4j7ki2asaqn"]
+
+[ext_resource type="TileSet" uid="uid://b0e4fmlnck2vu" path="res://Tileset/TileSet.tres" id="1_k7tie"]
+[ext_resource type="StyleBox" uid="uid://cg4jqyqivnhw5" path="res://Items/Assets/StyleBox/ButtonNormal.tres" id="4_wcfm0"]
+[ext_resource type="StyleBox" uid="uid://dhdetrbxll54g" path="res://Items/Assets/StyleBox/ButtonPress.tres" id="5_1k1pe"]
+[ext_resource type="StyleBox" uid="uid://fhxrt674oax8" path="res://Items/Assets/StyleBox/ScrollGrab.tres" id="6_q3aef"]
+[ext_resource type="StyleBox" uid="uid://c8uh7aqt36vpk" path="res://Items/Assets/StyleBox/ButtonHover.tres" id="6_q3d8s"]
+[ext_resource type="StyleBox" uid="uid://sckxeobbvp8e" path="res://Items/Assets/StyleBox/ScrollGrabHi.tres" id="7_1k1pe"]
+[ext_resource type="Script" uid="uid://kpnjksdevwmm" path="res://button.gd" id="7_jw288"]
+[ext_resource type="StyleBox" uid="uid://bm2onywat4703" path="res://Items/Assets/StyleBox/ScrollBar.tres" id="7_wcfm0"]
+[ext_resource type="StyleBox" uid="uid://dk5fwbqt4pxgw" path="res://Items/Assets/StyleBox/ScrollGrabPick.tres" id="8_q3d8s"]
+[ext_resource type="Texture2D" uid="uid://c6vjkjyewr4d3" path="res://Items/Assets/Ingredients/Potato.png" id="9_0na2v"]
+[ext_resource type="Texture2D" uid="uid://btjptnkvjjx2f" path="res://Cooking_Appliances/Rice_cooker.png" id="10_vy2ro"]
+[ext_resource type="Texture2D" uid="uid://1bldgjapn0me" path="res://Items/Assets/(Raw)French_Fries.png" id="11_kbstr"]
+[ext_resource type="Texture2D" uid="uid://clume7nqv1gou" path="res://Items/Assets/Ingredients/(Raw)Mystery_Meat.png" id="12_vaqbj"]
+[ext_resource type="Texture2D" uid="uid://2im5ryfx2720" path="res://Items/Assets/Mystery_Meat.png" id="13_8ha1l"]
+[ext_resource type="Texture2D" uid="uid://cjfd88y20p54x" path="res://Items/Assets/Ingredients/Egg.png" id="14_cpof6"]
+[ext_resource type="Texture2D" uid="uid://dwrmlgb4hwec8" path="res://Cooking_Appliances/Pizza_oven.png" id="15_yxgjx"]
+[ext_resource type="Texture2D" uid="uid://b0bg8px6e287i" path="res://Items/Assets/Boiled_Egg.png" id="16_368su"]
+[ext_resource type="Texture2D" uid="uid://72cvdsdeuei3" path="res://Items/Assets/Ingredients/Fried_Egg.png" id="16_q3d8s"]
+[ext_resource type="Texture2D" uid="uid://dh70t3k5ptgle" path="res://Items/Assets/Ingredients/Kelp.png" id="17_e0njk"]
+[ext_resource type="Texture2D" uid="uid://dxoam7j7by4br" path="res://Items/Assets/Dried_Kelp.png" id="18_78qr1"]
+[ext_resource type="Texture2D" uid="uid://c0s5xdmu6ifge" path="res://Items/Assets/Ingredients/Wood.png" id="19_bbh1m"]
+[ext_resource type="Texture2D" uid="uid://pxgcxhdolr2v" path="res://Items/Assets/Charcoal.png" id="20_8kx5a"]
+[ext_resource type="Texture2D" uid="uid://bxpcxmf8p78a3" path="res://Cooking_Appliances/Refrigirator.png" id="21_06n1p"]
+[ext_resource type="Texture2D" uid="uid://6n4w3qigun08" path="res://Items/Assets/Bread.png" id="21_07jg2"]
+[ext_resource type="Texture2D" uid="uid://dc8a4opn1ltwy" path="res://Items/Assets/Pizza_Pepperoni.png" id="22_m6bph"]
+[ext_resource type="Texture2D" uid="uid://mmh7n8mxj3n8" path="res://Items/Assets/whatthefuck.png" id="22_q3aef"]
+[ext_resource type="Texture2D" uid="uid://b50ywvgktpqxp" path="res://Items/Assets/Vodka.png" id="27_jw288"]
+[ext_resource type="Texture2D" uid="uid://y8p6r0xpwdut" path="res://Items/Assets/Ingredients/Bacon_And_Egg.png" id="28_hrrt0"]
+[ext_resource type="Texture2D" uid="uid://dyu1ikxed4n70" path="res://Cooking_Appliances/Geman_saw.png" id="29_0na2v"]
+[ext_resource type="Texture2D" uid="uid://ctlg5n8pt2wcq" path="res://Items/Assets/Doorframe.png" id="30_vy2ro"]
+
+[sub_resource type="Theme" id="Theme_k7tie"]
+HScrollBar/styles/grabber = ExtResource("6_q3aef")
+HScrollBar/styles/grabber_highlight = ExtResource("7_1k1pe")
+HScrollBar/styles/grabber_pressed = ExtResource("8_q3d8s")
+HScrollBar/styles/scroll = ExtResource("7_wcfm0")
+
+[node name="Node2D" type="Node2D" unique_id=733052705]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1955432594]
+position = Vector2(3859, 1133)
+tile_map_data = PackedByteArray("AAD7//n/AgADAAIAAAD8//n/AgADAAIAAAD+//n/AgAJAAAAAAD///n/AgAKAAAAAAAAAPn/AgAFAAAAAAD8//r/AgADAAMAAAD8//v/AgACAAIAAAD7//r/AgADAAMAAAD7//v/AgACAAIAAAD7//z/AgACAAMAAAD9//n/AgAIAAMAAAD9//r/AgAEAAEAAAABAPn/AgADAAIAAAABAPr/AgADAAMAAAACAPn/AgAEAAIAAAACAPr/AgAEAAMAAAD9//z/AgAFAAAAAAD+//v/AgAJAAIAAAD+//z/AgACAAMAAAAEAPz/AgACAAMAAAAEAPv/AgACAAIAAAAEAPr/AgAEAAEAAAAEAPn/AgADAAAAAAABAPv/AgACAAIAAAADAPn/AgACAAAAAAD+//r/AgAJAAEAAAAAAPr/AgACAAEAAAD///r/AgAKAAEAAAD///v/AgAKAAIAAAAAAPv/AgACAAIAAAACAPv/AgACAAIAAAADAPv/AgABAAIAAAADAPr/AgAFAAEAAAD6//n/AgABAAAAAAD6//r/AgABAAEAAAD6//v/AgABAAIAAAD6//z/AgACAAMAAAD8//z/AgACAAMAAAD///z/AgACAAMAAAAAAPz/AgACAAMAAAABAPz/AgACAAMAAAACAPz/AgACAAMAAAADAPz/AgACAAMAAAAFAPv/AgACAAIAAAAFAPz/AgACAAMAAAAGAPv/AgAFAAIAAAAGAPz/AgACAAMAAAAHAPv/AgAGAAIAAAAHAPz/AgAGAAMAAAAFAPr/AgAHAAAAAAAGAPr/AgADAAMAAAAHAPr/AgADAAMAAAAHAPn/AgADAAIAAAAGAPn/AgADAAIAAAAFAPn/AgAEAAAAAAAHAAoAAwABAAcAAAAGAAoAAwAAAAcAAAAFAAoAAwABAAcAAAAEAAoAAwAAAAcAAAADAAoAAwABAAcAAAACAAoAAwAAAAcAAAABAAoAAwABAAcAAAAAAAoAAwAAAAcAAAD//woAAwABAAcAAAD+/woAAwAAAAcAAAD9/woAAwABAAcAAAD8/woAAwAAAAcAAAD7/woAAwABAAcAAAD4/woAAwAJAAgAAAD1/wEAAgACAAMAAAD2/wEAAgACAAMAAAD3/wEAAgAFAAMAAAD4/wEAAwAFAAgAAAD4/wIAAwAJAAcAAAD4/wMAAwAKAAYAAAD4/wQAAwAKAAcAAAD4/wUAAwAKAAgAAAD4/wYAAgAFAAQAAAD4/wcAAwACAAIAAAD4/wgAAwACAAIAAAD4/wkAAwAJAAgAAAD5/wEAAwAIAAkAAAD5/wIAAwAGAAAAAAD5/wMAAwAGAAEAAAD5/wQAAwABAAcAAAD5/wUAAwADAAQAAAD5/wYAAwABAAUAAAD5/wcAAwADAAQAAAD5/wgAAwABAAcAAAD5/wkAAwADAAQAAAD6/wIAAwACAAQAAAD6/wMAAwAIAAYAAAD6/wQAAwAIAAcAAAD6/wUAAwABAAcAAAD6/wYAAwADAAQAAAD6/wcAAwABAAcAAAD6/wgAAwADAAQAAAD6/wkAAwABAAcAAAD7/wIAAwAIAAAAAAD7/wMAAwAIAAEAAAD7/wQAAwABAAcAAAD7/wUAAwADAAQAAAD7/wYAAwABAAcAAAD7/wcAAwADAAQAAAD7/wgAAwACAAYAAAD7/wkAAwADAAQAAAD8/wIAAwAIAAAAAAD8/wMAAwAGAAEAAAD8/wQAAwADAAQAAAD8/wUAAwABAAcAAAD8/wYAAwADAAQAAAD8/wcAAwABAAcAAAD8/wgAAwADAAQAAAD8/wkAAwABAAcAAAD9/wIAAwAIAAAAAAD9/wMAAwAGAAEAAAD9/wQAAwABAAcAAAD9/wUAAwADAAQAAAD9/wYAAwABAAcAAAD9/wcAAwAFAAIAAAD9/wgAAwAFAAQAAAD9/wkAAwADAAQAAAD+/wIAAwAJAAAAAAD+/wMAAwAJAAEAAAD+/wQAAwACAAUAAAD+/wUAAwADAAUAAAD+/wYAAwADAAQAAAD+/wcAAwAGAAIAAAD+/wgAAwAGAAQAAAD+/wkAAwACAAYAAAD//wAAAgACAAMAAAD//wEAAgACAAMAAAD//wIAAwABAAcAAAD//wMAAwADAAQAAAD//wQAAwABAAcAAAD//wUAAwADAAQAAAD//wYAAwABAAcAAAD//wcAAwAHAAIAAAD//wgAAwAHAAQAAAD//wkAAwADAAQAAAAAAAAAAgACAAMAAAAAAAEAAgACAAMAAAAAAAIAAwADAAQAAAAAAAMAAwABAAcAAAAAAAQAAwADAAQAAAAAAAUAAwABAAcAAAAAAAYAAwADAAQAAAAAAAcAAwAHAAIAAAAAAAgAAwAHAAQAAAAAAAkAAwABAAcAAAABAAEAAwAFAAkAAAABAAIAAwAFAAAAAAABAAMAAwAFAAEAAAABAAQAAwABAAcAAAABAAUAAwADAAQAAAABAAYAAwABAAcAAAABAAcAAwAIAAIAAAABAAgAAwAIAAQAAAABAAkAAwADAAQAAAACAAEAAwAIAAkAAAACAAIAAwAGAAAAAAACAAMAAwAGAAEAAAACAAQAAwADAAQAAAACAAUAAwABAAcAAAACAAYAAwADAAQAAAACAAcAAwAJAAIAAAACAAgAAwAJAAQAAAACAAkAAwABAAcAAAADAAEAAwAIAAkAAAADAAIAAwAHAAAAAAADAAMAAwAGAAEAAAADAAQAAwABAAcAAAADAAUAAwADAAQAAAADAAYAAwABAAcAAAADAAcAAwADAAQAAAADAAgAAwABAAcAAAADAAkAAwADAAQAAAAEAAEAAwAIAAkAAAAEAAIAAwAIAAAAAAAEAAMAAwAGAAEAAAAEAAQAAwADAAQAAAAEAAUAAwADAAcAAAAEAAYAAwADAAQAAAAEAAcAAwABAAcAAAAEAAgAAwADAAQAAAAEAAkAAwABAAcAAAAFAAEAAwAIAAkAAAAFAAIAAwAGAAAAAAAFAAMAAwAGAAEAAAAFAAQAAwABAAUAAAAFAAUAAwADAAQAAAAFAAYAAwABAAcAAAAFAAcAAwADAAQAAAAFAAgAAwADAAUAAAAFAAkAAwADAAQAAAAGAAEAAwAIAAkAAAAGAAIAAwAGAAAAAAAGAAMAAwAIAAEAAAAGAAQAAwAKAAEAAAAGAAUAAwAFAAMAAAAGAAYAAwAFAAMAAAAGAAcAAwAFAAQAAAAGAAgAAwADAAQAAAAGAAkAAwABAAUAAAAHAAEAAwACAAIAAAAHAAIAAwAFAAgAAAAHAAMAAwAFAAgAAAAHAAQAAwAFAAgAAAAHAAUAAwAFAAgAAAAHAAYAAwAFAAgAAAAHAAcAAwAFAAkAAAAHAAgAAwAHAAAAAAAHAAkAAwAFAAEAAAD///3/AgACAAMAAAD+//3/AgACAAMAAAD9//3/AgAHAAEAAAD8//3/AgACAAMAAAD7//3/AgAFAAMAAAD6//3/AgACAAMAAAD6//7/AgACAAMAAAD7//7/AgAFAAMAAAD8//7/AgABAAMAAAD9//7/AgACAAIAAAD+//7/AgAFAAMAAAD///7/AgAFAAMAAAAGAP//AgAFAAQAAAAFAP//AgAFAAQAAAAEAP//AgAFAAQAAAADAP//AgAFAAQAAAACAP//AgAFAAQAAAABAP//AgACAAQAAAAAAP//AgAFAAMAAAD/////AgAFAAMAAAD+////AgABAAQAAAD9////AgAFAAQAAAD8////AgAFAAQAAAD7////AgAFAAQAAAD6////AgAFAAQAAAAHAP//AgAGAAQAAAAHAP3/AgAGAAMAAAAHAP7/AgAGAAMAAAAGAP3/AgACAAMAAAAFAP3/AgACAAMAAAAFAP7/AgACAAMAAAAEAP7/AgACAAMAAAADAP7/AgACAAMAAAACAP7/AgACAAMAAAABAP7/AgACAAMAAAABAP3/AgACAAMAAAAAAP3/AgACAAMAAAACAP3/AgACAAMAAAADAP3/AgACAAMAAAAEAP3/AgACAAMAAAAGAP7/AgACAAMAAAAAAP7/AgACAAMAAAD6/wEAAwACAAMAAAD7/wEAAwAIAAkAAAD8/wEAAwAIAAkAAAD9/wEAAwAIAAkAAAD+/wEAAwAJAAgAAAD+/wAAAwADAAEAAAD6/wAAAwAIAAUAAAD7/wAAAwAIAAUAAAD8/wAAAwAIAAUAAAD9/wAAAwAIAAUAAAABAAAAAwABAAEAAAACAAAAAwAIAAUAAAADAAAAAwAIAAUAAAAEAAAAAwAIAAUAAAAFAAAAAwAIAAUAAAAGAAAAAwAIAAUAAAAHAAAAAwAIAAUAAAAIAPn/AwACAAIAAAAIAPr/AwACAAIAAAAIAPv/AwACAAIAAAAIAPz/AwACAAIAAAAIAP3/AwACAAIAAAAIAP7/AwACAAIAAAAIAP//AwACAAIAAAAIAAAAAwACAAIAAAD1//j/AwACAAIAAGD2//j/AwACAAIAAGD3//j/AwACAAIAAGD4//j/AwACAAIAAAD5//j/AwACAAIAAAD6//j/AwACAAIAAAD7//j/AwACAAIAAAD8//j/AwACAAIAAAD9//j/AwACAAIAAAD+//j/AwACAAIAAAD///j/AwACAAIAAAAAAPj/AwACAAIAAAABAPj/AwACAAIAAAACAPj/AwACAAIAAAADAPj/AwACAAIAAAAEAPj/AwACAAIAAAAFAPj/AwACAAIAAAAGAPj/AwACAAIAAAAHAPj/AwACAAIAAAAIAPj/AwACAAIAAAD0//j/AwACAAIAAAD0//n/AgACAAAAAAD0//r/AgAFAAEAAAD0//v/AgAFAAIAAAD0//z/AgACAAMAAAD0//3/AgACAAMAAAD0//7/AgACAAMAAAD0////AgACAAMAAAD0/wAAAgACAAMAAAD0/wEAAgACAAMAAADz//j/AwACAAIAAADz//n/AgABAAAAAADz//r/AgACAAEAAADz//v/AgACAAIAAADz//z/AgACAAMAAADz//3/AgACAAMAAADz//7/AgACAAMAAADz////AgACAAMAAADz/wAAAgACAAMAAADz/wEAAgACAAMAAADy//j/AwACAAIAAADy//n/AwAJAAgAAADy//r/AwAJAAgAAADy//v/AwAJAAgAAADy//z/AwAJAAgAAADy//3/AwAJAAgAAADy//7/AwAJAAgAAADy////AwAJAAgAAADy/wAAAwAJAAgAAADy/wEAAwAJAAgAAAD1//n/AgADAAAAAAD1//r/AgAEAAEAAAD1//v/AgACAAIAAAD1//z/AgACAAMAAAD1//3/AgACAAMAAAD1//7/AgACAAMAAAD2//n/AgAEAAAAAAD2//r/AgADAAEAAAD2//v/AgACAAIAAAD2//z/AgACAAMAAAD2//3/AgAIAAQAAAD2//7/AgACAAMAAAD3//n/AgADAAIAAAD3//r/AgADAAMAAAD3//v/AgACAAIAAAD3//z/AgACAAMAAAD3//3/AgACAAMAAAD3//7/AgACAAMAAAD1////AgACAAMAAAD1/wAAAgACAAMAAAD2/wAAAgAFAAMAAAD3/wAAAgAFAAMAAAD4//7/AgAIAAIAAAD5//7/AgAIAAIAAAD4/wAAAwABAAEAAAD5/wAAAwAIAAUAAAD4//3/AgAIAAEAAAD4//z/AgAHAAIAAAD4//v/AwAFAAgAAAD4//r/AwAFAAgAAAD4//n/AwAFAAgAAAD5//n/AwAJAAgAAAD5//r/AwAJAAgAAAD5//v/AwAJAAgAAAD5//z/AgAHAAMAAAD5//3/AgAIAAEAAAD2////AgACAAMAAAD3////AgACAAMAAAD3/wYAAgAFAAQAAAD2/wYAAgACAAQAAAD1/wYAAgAFAAMAAAD1/wIAAgACAAMAAAD1/wMAAgACAAMAAAD1/wQAAgACAAMAAAD1/wUAAgACAAMAAAD0/wUAAgABAAMAAAD2/wUAAgACAAMAAAD2/wQAAgACAAMAAAD2/wMAAgACAAMAAAD2/wIAAgACAAMAAAD3/wIAAgAFAAMAAAD3/wMAAgAFAAMAAAD3/wQAAgAFAAMAAAD3/wUAAgAFAAMAAAD0/wYAAgABAAQAAADz/wYAAgAFAAQAAADz/wUAAgACAAMAAADz/wQAAgACAAMAAADz/wMAAgACAAMAAADz/wIAAgACAAMAAAD0/wIAAgACAAMAAAD0/wMAAgACAAMAAAD0/wQAAgACAAMAAAD9//v/AgACAAIAAAD4////AgACAAQAAAD5////AgAFAAQAAAAIAAkAAwAGAAEAAAAJAAkAAwAJAAEAAAAKAAkAAwABAAcAAAAMAAkAAwABAAcAAAALAAgAAwABAAcAAAAMAAgAAwAAAAcAAAAKAAgAAwAJAAQAAAANAAgAAwABAAcAAAANAAkAAwAAAAcAAAAOAAkAAwABAAcAAAAOAAgAAwAAAAcAAAAPAAgAAwAFAAMAAAAPAAkAAwAFAAMAAAAQAAkAAwAFAAgAAAAOAAoAAwAAAAcAAAAPAAoAAwAFAAQAAAAMAAoAAwAAAAcAAAANAAoAAwABAAcAAAAKAAoAAwAAAAcAAAALAAoAAwABAAcAAAAQAAgAAwAFAAgAAAAQAAoAAwAFAAgAAAALAAcAAwAAAAcAAAAMAAcAAwABAAcAAAANAAcAAwAAAAcAAAAOAAcAAwABAAcAAAAPAAcAAwAKAAEAAAAQAAcAAwAFAAgAAAAKAAcAAwAKAAIAAAAGAAwAAwACAAIAAAAKAAUAAwAHAAAAAAALAAUAAwAGAAAAAAALAAYAAwAGAAEAAAAMAAUAAwAHAAAAAAAMAAYAAwAIAAEAAAANAAUAAwAIAAAAAAANAAYAAwAIAAEAAAAOAAUAAwAHAAAAAAAOAAYAAwAGAAEAAAAJAAcAAwAJAAkAAAAPAAUAAwAHAAAAAAAPAAYAAwAIAAEAAAAQAAUAAwAFAAgAAAAQAAYAAwAFAAgAAAALAAkAAwABAAYAAAAJAAgAAwAJAAAAAAAIAAgAAwAIAAAAAAAIAAoAAwAAAAcAAAAJAAoAAwABAAcAAAD5/woAAwABAAcAAAD6/woAAwABAAYAAAAPAAsAAwAIAAUAAAAOAAsAAwAIAAUAAAANAAsAAwAIAAUAAAAMAAsAAwAIAAUAAAALAAsAAwAIAAUAAAAKAAsAAwAIAAUAAAAAAAsAAwAIAAUAAAABAAsAAwAIAAUAAAD//wsAAwAIAAUAAAD+/wsAAwAIAAUAAAD4/wsAAwACAAIAAAD5/wsAAwAIAAUAAAD6/wsAAwAIAAUAAAD7/wsAAwAIAAUAAAD8/wsAAwAIAAUAAAD9/wsAAwAIAAUAAAACAAsAAwAIAAUAAAADAAsAAwAIAAUAAAAEAAsAAwAIAAUAAAAFAAsAAwAIAAUAAAAGAAsAAwAIAAUAAAAHAAsAAwAIAAUAAAAIAAsAAwAIAAUAAAAJAAsAAwAIAAUAAAAJAAUAAwAJAAgAAAAJAAYAAwAJAAgAAAAIAAcAAwAIAAkAAAAKAAYAAwAIAAEAAADy/wYAAwAJAAgAAADy/wUAAwAJAAgAAADy/wQAAwAJAAgAAADy/wMAAwAJAAgAAADy/wIAAwAJAAgAAAD1/wcAAgAFAAMAAAD1/wgAAgAFAAMAAAD1/wkAAgAFAAMAAAD1/woAAgAIAAQAAAD0/woAAgAFAAMAAADz/woAAgAFAAMAAADy/woAAgAFAAMAAADx/woAAgAFAAMAAADx/wkAAgAFAAMAAADy/wkAAgAIAAIAAADz/wkAAgAIAAIAAAD0/wkAAgAIAAIAAADx/wgAAgACAAIAAADw/wgAAgACAAIAAADv/wgAAgACAAIAAADv/wcAAgADAAEAAADw/wcAAgADAAEAAADx/wcAAgAHAAAAAADv/wYAAgAFAAAAAADw/wYAAgAIAAMAAADx/wYAAgABAAAAAADw/wkAAgACAAMAAADv/wkAAgACAAMAAADv/woAAgACAAMAAADw/woAAgACAAMAAADy/wgAAgAIAAEAAADz/wgAAgAIAAEAAAD0/wgAAgAIAAEAAADy/wcAAgAIAAAAAADz/wcAAgAIAAAAAAD0/wcAAgAIAAAAAADu/woAAwAJAAgAAADu/wkAAwAJAAgAAADu/wgAAwAJAAgAAADu/wcAAwAJAAgAAADu/wYAAwAJAAgAAADv/wsAAwAIAAUAAADw/wsAAwAIAAUAAADx/wsAAwAIAAUAAADy/wsAAwAIAAUAAADz/wsAAwAIAAUAAAD0/wsAAwAIAAUAAAD1/wsAAwAIAAUAAAD2/woAAwAFAAgAAAD2/wkAAwAFAAgAAAD2/wgAAwAFAAgAAAD2/wcAAwAFAAgAAADI/+7/AgAIAAMAAADH/+7/AgADAAIAAADG/+7/AgAIAAMAAADF/+7/AgAIAAMAAADE/+7/AgAIAAMAAADD//D/AgACAAIAAADD//H/AgAFAAMAAADE//H/AgAFAAMAAADF//H/AgAFAAMAAADG//H/AgAFAAMAAADH//H/AgAFAAMAAADI//H/AgABAAMAAADI//D/AgACAAIAAADI/+//AgAFAAEAAADH/+//AgADAAMAAADH//D/AgACAAIAAADG//D/AgACAAIAAADF//D/AgACAAIAAADE//D/AgACAAIAAADF/+//AgACAAEAAADG/+//AgADAAEAAADE/+//AgABAAEAAADI//L/AgAFAAMAAADH//L/AgAFAAMAAADG//L/AgAFAAMAAADF//L/AgAFAAMAAADE//L/AgAFAAMAAADD//L/AgAFAAMAAADJ/+7/AgAIAAMAAADJ//D/AgAFAAIAAADJ//H/AgAFAAMAAADJ//L/AgAFAAMAAADK//L/AgAFAAMAAADK//H/AgAFAAMAAADK//D/AgACAAIAAADK/+//AgADAAEAAADK/+7/AgAIAAMAAADL/+7/AgAIAAMAAADL/+//AgADAAEAAADL//D/AgACAAIAAADL//H/AgAFAAMAAADL//L/AgAFAAMAAADD/+7/AgAIAAMAAADJ/+//AgAHAAAAAADD/+//AgADAAEAAAA=")
+tile_set = ExtResource("1_k7tie")
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="Button3" type="Button" parent="." unique_id=1639139001]
+offset_left = -16.0
+offset_top = 224.0
+offset_right = 152.0
+offset_bottom = 256.0
+theme_override_styles/normal = ExtResource("4_wcfm0")
+theme_override_styles/pressed = ExtResource("5_1k1pe")
+theme_override_styles/hover = ExtResource("6_q3d8s")
+text = "BACK"
+script = ExtResource("7_jw288")
+scene_path = "res://Scenes/MainMenu.tscn"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1876296933]
+clip_contents = false
+offset_left = 152.0
+offset_top = 32.0
+offset_right = 472.0
+offset_bottom = 248.0
+theme = SubResource("Theme_k7tie")
+vertical_scroll_mode = 0
+
+[node name="VBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=1827494075]
+layout_mode = 2
+theme_override_constants/separation = 90
+
+[node name="HBoxContainer" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=813469075]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1405191057]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer/Control" unique_id=1936630752]
+texture = ExtResource("9_0na2v")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=332987615]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer/Control2" unique_id=1053725176]
+position = Vector2(-4, 0)
+texture = ExtResource("10_vy2ro")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1269726824]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer/Control3" unique_id=66206427]
+position = Vector2(-8, 0)
+texture = ExtResource("11_kbstr")
+
+[node name="HBoxContainer2" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=672548999]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer2" unique_id=1821120879]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer2/Control" unique_id=199122397]
+texture = ExtResource("12_vaqbj")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer2" unique_id=1628038466]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer2/Control2" unique_id=318389099]
+position = Vector2(-4, 0)
+texture = ExtResource("10_vy2ro")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer2" unique_id=1884913783]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer2/Control3" unique_id=1061967904]
+position = Vector2(-8, 0)
+texture = ExtResource("13_8ha1l")
+
+[node name="HBoxContainer8" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1718394254]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer8" unique_id=1033476276]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer8/Control" unique_id=256723947]
+texture = ExtResource("14_cpof6")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer8" unique_id=1490805299]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer8/Control2" unique_id=386368612]
+position = Vector2(-4, 0)
+texture = ExtResource("10_vy2ro")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer8" unique_id=2081451373]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer8/Control3" unique_id=241497134]
+position = Vector2(-8, 0)
+texture = ExtResource("16_q3d8s")
+
+[node name="HBoxContainer3" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=488918536]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer3" unique_id=9144262]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer3/Control" unique_id=844743754]
+texture = ExtResource("14_cpof6")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer3" unique_id=628102836]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer3/Control2" unique_id=1715278319]
+position = Vector2(-4, 0)
+texture = ExtResource("15_yxgjx")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer3" unique_id=1329616085]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer3/Control3" unique_id=624064012]
+position = Vector2(-8, 0)
+texture = ExtResource("16_368su")
+
+[node name="HBoxContainer4" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=376418799]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer4" unique_id=924579708]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer4/Control" unique_id=1818031676]
+texture = ExtResource("17_e0njk")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer4" unique_id=317532043]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer4/Control2" unique_id=557279447]
+position = Vector2(-4, 0)
+texture = ExtResource("15_yxgjx")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer4" unique_id=127157721]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer4/Control3" unique_id=1305107369]
+position = Vector2(-8, 0)
+texture = ExtResource("18_78qr1")
+
+[node name="HBoxContainer5" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1233631830]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer5" unique_id=1762859887]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer5/Control" unique_id=1030977740]
+texture = ExtResource("19_bbh1m")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer5" unique_id=393370701]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer5/Control2" unique_id=1500152225]
+position = Vector2(-4, 0)
+texture = ExtResource("15_yxgjx")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer5" unique_id=737450765]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer5/Control3" unique_id=291239268]
+position = Vector2(-8, 0)
+texture = ExtResource("20_8kx5a")
+
+[node name="HBoxContainer6" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=789323493]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer6" unique_id=685294458]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer6/Control" unique_id=1818783714]
+texture = ExtResource("21_07jg2")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer6" unique_id=591282411]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer6/Control2" unique_id=2042262977]
+position = Vector2(-4, 0)
+texture = ExtResource("15_yxgjx")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer6" unique_id=1528892878]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer6/Control3" unique_id=760140234]
+position = Vector2(-8, 0)
+texture = ExtResource("22_m6bph")
+
+[node name="HBoxContainer7" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1212920554]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer7" unique_id=859487382]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer7/Control" unique_id=1184269405]
+texture = ExtResource("22_m6bph")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer7" unique_id=1792860209]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer7/Control2" unique_id=2094140796]
+position = Vector2(-4, 0)
+texture = ExtResource("21_06n1p")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer7" unique_id=1612611384]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer7/Control3" unique_id=1371117046]
+position = Vector2(-8, 0)
+texture = ExtResource("22_q3aef")
+
+[node name="HBoxContainer10" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1549713654]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer10" unique_id=1217740893]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer10/Control" unique_id=900371633]
+texture = ExtResource("16_q3d8s")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer10" unique_id=1286802482]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer10/Control2" unique_id=1555927284]
+position = Vector2(-4, 0)
+texture = ExtResource("21_06n1p")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer10" unique_id=2143026378]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer10/Control3" unique_id=469173586]
+position = Vector2(-8, 0)
+texture = ExtResource("28_hrrt0")
+
+[node name="HBoxContainer9" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1640921164]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer9" unique_id=2088198244]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer9/Control" unique_id=424066145]
+texture = ExtResource("9_0na2v")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer9" unique_id=81793311]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer9/Control2" unique_id=1976728663]
+position = Vector2(-4, 0)
+texture = ExtResource("21_06n1p")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer9" unique_id=624388480]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer9/Control3" unique_id=1262667783]
+position = Vector2(-8, 0)
+texture = ExtResource("27_jw288")
+
+[node name="HBoxContainer11" type="VBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1979048472]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="Control" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer11" unique_id=885604281]
+layout_mode = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer11/Control" unique_id=826047779]
+texture = ExtResource("19_bbh1m")
+
+[node name="Control2" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer11" unique_id=481744099]
+layout_mode = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer11/Control2" unique_id=988171524]
+position = Vector2(-4, 0)
+texture = ExtResource("29_0na2v")
+
+[node name="Control3" type="Control" parent="ScrollContainer/VBoxContainer/HBoxContainer11" unique_id=1373590854]
+layout_mode = 2
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/VBoxContainer/HBoxContainer11/Control3" unique_id=228172146]
+position = Vector2(-8, 0)
+texture = ExtResource("30_vy2ro")
+
+[connection signal="pressed" from="Button3" to="Button3" method="_on_pressed"]

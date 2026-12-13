@@ -22,6 +22,6 @@ func _physics_process(delta):
 			customer.world = world
 			world.add_child(customer)
 			customer.door_pos = global_position
-			customer.customer_number = world.customer_count
+			customer.customer_number = world.customer_count_no_perm
 			customer.global_position = global_position
 			world.customer_play()

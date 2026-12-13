@@ -11,17 +11,19 @@ config_version=5
 [application]
 
 config/name="KevinsCafe"
-run/main_scene="uid://b2jhq5lxv6ly0"
+run/main_scene="uid://mmxc0ke0hmu2"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
 [autoload]
 
 Recipes="*uid://vaqmlye46lsn"
+Config="*uid://wp1erfyj4ufu"
+Music="*uid://b2q3rohw0seen"
 
 [display]
 
-window/size/viewport_width=320
+window/size/viewport_width=480
 window/size/viewport_height=240
 window/size/window_width_override=1280
 window/size/window_height_override=720

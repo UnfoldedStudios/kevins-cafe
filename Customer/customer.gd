@@ -113,6 +113,7 @@ func _physics_process(delta):
 			
 func fail():
 	world.permanent_count += 1
+	world.score = int(world.score * 0.9)
 	state = State.Recieve
 	
 func win():

@@ -22,6 +22,8 @@ extends CharacterBody2D
 @onready var score = $Score
 @onready var customers = $Customers
 
+@onready var warning = $ColorRect
+
 var held_item_name : String = ""
 
 var mod_angle : int

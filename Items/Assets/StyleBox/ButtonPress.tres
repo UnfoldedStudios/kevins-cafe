@@ -1,0 +1,11 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://dhdetrbxll54g"]
+
+[resource]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.25882354, 0.09803922, 0.0627451, 1)
+corner_radius_bottom_right = 31
+corner_detail = 1
+expand_margin_right = 10.0
