@@ -92,14 +92,17 @@ func _physics_process(_delta):
 		nscoreTimer = scoreTimer
 	
 	if is_11:
+		player.time_left.visible = true
 		player.warning.visible = true
 		ntimer -= 1
+		player.time_left.text = str(int(ntimer / 60.0))
 		if ntimer < 1:
 			Config.save_options("Score","lastscore",score)
 			Music.play()
 			get_tree().change_scene_to_file("res://Scenes/EndScreen.tscn")
 	else:
 		player.warning.visible = false
+		player.time_left.visible = false
 		ntimer = timer11 * 60
 		
 			

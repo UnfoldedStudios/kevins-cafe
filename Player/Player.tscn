@@ -103,25 +103,36 @@ volume_db = -80.0
 autoplay = true
 
 [node name="Score" type="Label" parent="." unique_id=386860661]
-offset_left = -344.0
-offset_top = -202.0
-offset_right = -228.0
-offset_bottom = -179.0
+offset_left = -368.0
+offset_top = -192.0
+offset_right = -252.0
+offset_bottom = -169.0
 text = "Score: 0000000"
 
 [node name="Customers" type="Label" parent="." unique_id=665195378]
-offset_left = -344.0
-offset_top = -178.0
-offset_right = -233.0
-offset_bottom = -155.0
+offset_left = -368.0
+offset_top = -168.0
+offset_right = -257.0
+offset_bottom = -145.0
 text = "Customers: 00"
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1934236698]
+[node name="TimeLeft" type="Label" parent="." unique_id=909375969]
 visible = false
+z_index = 4096
+offset_left = 312.0
+offset_top = -192.0
+offset_right = 376.0
+offset_bottom = -112.0
+text = "60"
+resize_font_to_fit = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1934236698]
+z_index = 4095
 offset_left = -688.0
 offset_top = -408.0
 offset_right = 904.0
 offset_bottom = 648.0
+mouse_filter = 2
 color = Color(0.93, 0, 0, 0.18039216)
 
 [connection signal="area_entered" from="Area2D" to="." method="_item_entered"]

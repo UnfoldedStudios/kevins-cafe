@@ -27,9 +27,9 @@ func _load_all_items():
 	var base = "res://Items/Items/"
 	
 	for file in DirAccess.get_files_at(base):
-		var wname = file.replace(".tres", "")
-		var path = base + file
-		var item = load(path)
+		var wname = file.replace(".tres.remap", "")
+		var npath = base + file.replace(".remap","")
+		var item = load(npath)
 		itemList[wname] = item
 	
 	config.load(path)

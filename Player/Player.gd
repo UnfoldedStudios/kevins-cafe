@@ -21,6 +21,7 @@ extends CharacterBody2D
 
 @onready var score = $Score
 @onready var customers = $Customers
+@onready var time_left = $TimeLeft
 
 @onready var warning = $ColorRect
 
